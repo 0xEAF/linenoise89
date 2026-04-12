@@ -11,6 +11,16 @@ Built on top of the [linenoise-win32](https://github.com/msteveb/linenoise) fork
 > Everything (except this tiny message) was written by AI (Claude Sonnet 4.6), because I'm not a C expert nor a terminal expert and I just wanted it C89 compatible and easy to use.
 > Normally it should be working fine though.
 
+> ## LICENSE
+>
+> For a few months I released this code without respecting the original author's licensing conditions. I would like to apologise and have changed the license
+> to the BSD 2-Clause License. Legally, it was only needed for the original license to be kept in every copy and fork of the project. However to
+> keep the freedom of the code and respect the original author's choice of liberty, I decided to change the code from being licensed under the MIT License
+> to being licensed under the BSD 2-Clause License.
+>
+> Pratically, this does not change anything, as the BSD 2-Clause License is less restrictive than the MIT License. You only gain rights here.
+> Please note that this applies to all versions of the code, even previous ones.
+
 ## Files
 
 | File | Purpose |
