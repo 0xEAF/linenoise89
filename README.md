@@ -18,7 +18,7 @@ Built on top of the [linenoise-win32](https://github.com/msteveb/linenoise) fork
 > keep the freedom of the code and respect the original author's choice of liberty, I decided to change the code from being licensed under the MIT License
 > to being licensed under the BSD 2-Clause License.
 >
-> Pratically, this does not change anything, as the BSD 2-Clause License is less restrictive than the MIT License. You only gain rights here.
+> Pratically, this does not change anything, as the BSD 2-Clause License is no more restrictive than the MIT License.
 > Please note that this applies to all versions of the code, even previous ones.
 
 ## Files
