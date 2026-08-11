@@ -8,7 +8,7 @@ Built on top of the [linenoise-win32](https://github.com/msteveb/linenoise) fork
 
 > ## WARNING
 > 
-> Everything (except this tiny message) was written by AI (Claude Sonnet 4.6), because I'm not a C expert nor a terminal expert and I just wanted it C89 compatible and easy to use.
+> Everything (except this message and the next one about licensing) was written by AI (Claude Sonnet 4.6), because I'm not a C expert nor a terminal expert and I just wanted it C89 compatible and easy to use.
 > Normally it should be working fine though.
 
 > ## LICENSE
